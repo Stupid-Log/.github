@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-![open source 2027](https://img.shields.io/badge/open_source-2027-B7FF63?style=for-the-badge&labelColor=26332B) ![first release v1.0.0](https://img.shields.io/badge/first_release-v1.0.0-B7FF63?style=for-the-badge&labelColor=26332B) ![self-hosted web app](https://img.shields.io/badge/self--hosted-web_app-B7FF63?style=for-the-badge&labelColor=26332B) ![license AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-B7FF63?style=for-the-badge&labelColor=26332B)
+![open source 2027](https://img.shields.io/badge/open_source-2027-B7FF63?style=for-the-badge&labelColor=26332B) ![first release v1.0.0](https://img.shields.io/badge/first_release-v1.0.0-B7FF63?style=for-the-badge&labelColor=26332B) ![self-hosted web app](https://img.shields.io/badge/self--hosted-web_app-B7FF63?style=for-the-badge&labelColor=26332B) ![license AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-B7FF63?style=for-the-badge&labelColor=26332B)
 
 **A self-hosted web app for your game library.**<br/>It runs on your computer and opens in your browser.
 
