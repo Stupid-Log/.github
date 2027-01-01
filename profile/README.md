@@ -114,8 +114,4 @@ Tell us what you would love to see in the [Discussions](https://github.com/Stupi
 
 ![Laravel](https://img.shields.io/badge/Laravel-26332B?style=for-the-badge&logo=laravel&logoColor=FF2D20) ![PHP](https://img.shields.io/badge/PHP-26332B?style=for-the-badge&logo=php&logoColor=8993BE) ![React](https://img.shields.io/badge/React-26332B?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-26332B?style=for-the-badge&logo=typescript&logoColor=3178C6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-26332B?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-26332B?style=for-the-badge&logo=postgresql&logoColor=699ECA) ![Docker](https://img.shields.io/badge/Docker-26332B?style=for-the-badge&logo=docker&logoColor=2496ED)
 
-<br/>
-
-<sub>Icons by <a href="https://lucide.dev">Lucide</a>. Game names, covers, and platform names belong to their owners.</sub>
-
 </div>
