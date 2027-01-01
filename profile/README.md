@@ -100,6 +100,10 @@ We’re aiming to launch Stupid Log v1.0.0 and publish the source code in **Q1 2
 - **Your library stays on your machine.** The app sends no usage data. It only asks Steam and IGDB for game details, and only what your AI agent reads goes to the AI service you use.
 - **Not official.** Stupid Log is not connected to any store or platform named here.
 
+## Support Stupid Log
+
+If you’d like to help us get Stupid Log ready for launch, you can [make a one-time donation on Ko-fi](https://ko-fi.com/insaydcyan).
+
 ## Have an idea?
 
 Tell us what you would love to see in the [Discussions](https://github.com/Stupid-Log/.github/discussions), and follow this organization to be there at launch.
