@@ -93,7 +93,7 @@ Coming with v1.0.0:
 | ⬜ | **Release checks** |
 | ⬜ | **Privacy and security review** |
 
-We are taking our time, because we want it to be stable and good to use from the first day.
+We’re aiming to launch Stupid Log v1.0.0 and publish the source code in **Q1 2027** (January through March).
 
 ## Good to know
 
