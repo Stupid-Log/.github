@@ -102,9 +102,9 @@ We’re aiming to launch Stupid Log v1.0.0 and publish the source code in **Q1 2
 
 ## Support Stupid Log
 
-Want a game tracker you can host yourself? A one-time donation helps us spend more time improving the library, making setup easier, and fixing bugs. Thanks for supporting Stupid Log.
+Thanks for following along as we build Stupid Log. It means a lot to us.
 
-**[Make a one-time donation on Ko-fi](https://ko-fi.com/insaydcyan)**
+If you’d like to leave a tip, you can [make a one-time donation on Ko-fi](https://ko-fi.com/insaydcyan).
 
 ## Have an idea?
 
