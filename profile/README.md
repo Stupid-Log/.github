@@ -10,7 +10,7 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Stupid-Log/.github/main/profile/assets/screens/home.webp" width="100%" alt="The home page of Stupid Log, with a game to continue" />
+<img src="https://raw.githubusercontent.com/Stupid-Log/.github/main/profile/assets/screens/home.webp" width="100%" alt="The home page of Stupid Log: a game to continue, what is being played, and the library at a glance" />
 
 ## What is Stupid Log?
 
@@ -60,8 +60,6 @@ You buy games everywhere. Some you finish, some you never start. Stupid Log puts
 
 Your games are spread over many stores, and most of them can't be imported the normal way. So we do it differently: **your own AI agent** brings them together and syncs your library, like Claude Code, Codex, or any other.
 
-How? You will see at launch. 👀
-
 <div align="center">
 
 **Steam · Epic Games · GOG · Xbox · PlayStation · Nintendo · EA app · Ubisoft Connect · Google Play Games · Game Center · itch.io · RetroAchievements**
@@ -79,15 +77,13 @@ Coming with v1.0.0:
 
 ## Progress
 
-<img src="https://raw.githubusercontent.com/Stupid-Log/.github/main/profile/assets/roadmap.svg" width="100%" alt="5 of 10 steps to v1.0.0 are done" />
+<img src="https://raw.githubusercontent.com/Stupid-Log/.github/main/profile/assets/roadmap.svg" width="100%" alt="3 of 8 steps to v1.0.0 are done" />
 
 | | Done |
 | :---: | --- |
 | ✅ | **Core app:** library, progress, DLC, money, and stats |
 | ✅ | **Yearly snapshots** with best games |
 | ✅ | **Backup and restore** |
-| ✅ | **Docker images** |
-| ✅ | **New design** with dark mode and frosted glass |
 
 | | Still in the way |
 | :---: | --- |
@@ -102,7 +98,6 @@ We are taking our time, because we want it to be stable and good to use from the
 ## Good to know
 
 - **Your library stays on your machine.** The app sends no usage data. It only asks Steam and IGDB for game details, and only what your AI agent reads goes to the AI service you use.
-- **For one person, at home.** It has no login for the open internet, so please don't put it there.
 - **Not official.** Stupid Log is not connected to any store or platform named here.
 
 ## Have an idea?
